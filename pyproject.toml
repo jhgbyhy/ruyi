@@ -1,0 +1,9 @@
+[project]
+name = "ruyi"
+version = "0.1.0"
+description = "企业大模型应用平台"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi[standard]>=0.123.0",
+]
